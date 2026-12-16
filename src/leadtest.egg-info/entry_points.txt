@@ -1,0 +1,2 @@
+[console_scripts]
+leadtest = leadtest.cli:main
